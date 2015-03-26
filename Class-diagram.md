@@ -1,3 +1,3 @@
-A test image:
+Breakout class diagram:
 
-![](http://i.imgur.com/YrCAjdK.jpg)
+![](http://i.imgur.com/zVMwdK6.jpg)
