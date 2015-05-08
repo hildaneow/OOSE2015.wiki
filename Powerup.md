@@ -1,0 +1,1 @@
+The PowerupExtendBar class is for powerups. It contains their direction vector, and a velocity and a update method.
