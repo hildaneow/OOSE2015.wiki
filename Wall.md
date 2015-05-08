@@ -1,0 +1,1 @@
+The wall extends the rectangle class. It contains a method from constructing walls and a boolean for if they are horizontal or not. It also has a getbouncedirection method that multiplies the y direction vector with -1 if its horizontal, or multiples the x direction with -1 if its vertical. It then returns the direction vector, making the ball change direction.
