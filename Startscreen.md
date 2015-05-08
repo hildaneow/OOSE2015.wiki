@@ -1,0 +1,1 @@
+A class that sets the screen to the start screen from the start. Contains a method that makes it possible to press space to start the game and set the level to 0 and lives to 4.
