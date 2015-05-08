@@ -1,0 +1,2 @@
+This is an interface which is extended in all classes that uses collision (ball brick, powerups so on)
+It has a vector that is called for the getBounceDirections within theses classes(ball brick...) and controls the ball).
