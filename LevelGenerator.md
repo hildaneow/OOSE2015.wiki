@@ -1,0 +1,4 @@
+Levelgenerator is used to make the first level where it makes bricks and then when all bricks are destroyed new bricks are created. It therefore creates two lists; one with bricks and one with bricks which cannot be destroyed (unbreackable). It also have a variable for the currentLevel which is used to make the game harder as level increase (more bad powerups and less good ones, done in another class). In init method it makes forloops that makes random bricks . 
+It has a firstLevel function which also initializes the starting bricks which is called after a gameover. It also removes any remaining bricks from last level which the player died at.
+A render method where it draws bricks.
+The newlevel method is called when the player has destroyed all bricks in a level. It then removes unbreakable bricks from last level and create new bricks and increases the variable which counts the currentLevel.
