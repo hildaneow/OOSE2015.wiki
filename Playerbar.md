@@ -1,0 +1,1 @@
+The playerbar class extends the rectangle class from the slick2D library. It is the little paddle in the bottom that the player controls, it contains methods that update the bars position, take user input to move the bar, and react when a powerup is picked up that affect the playerbar(the ones that make it bigger or smaller).
