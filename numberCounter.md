@@ -1,0 +1,2 @@
+This class keeps track of the players score (amount of bricks destroyed) and also the number of balls which the player has. This is done since the player should not lose life everytime a ball is lost but only when the player has one ball in play and it is lost.
+it therefore has three methods. two that counts balls (one counting up one counting down) and a method that counts the score (brickHit).
