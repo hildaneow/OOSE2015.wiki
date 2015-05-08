@@ -1,0 +1,1 @@
+The brick class extend rectangles. It has a method that returns the direction vector after collision and 2 methods that can return the x and y position of single bricks.
