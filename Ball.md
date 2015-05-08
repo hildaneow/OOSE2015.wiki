@@ -1,0 +1,1 @@
+The ball class extends the circle simpleslick2D class. It contains the method for creating a ball  and the update position method and a get direction method which returns the direction vector of the ball.
