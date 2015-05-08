@@ -1,1 +1,1 @@
-The PowerupExtendBar class is for powerups. It contains their direction vector, and a velocity and a update method.
+The PowerupExtendBar class is for powerups, it extends the circle class. It contains the direction vector, and a velocity and a update method.
